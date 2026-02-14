@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+<p> 
+  <img src="https://komarev.com/ghpvc/?username=mahekmullani786&label=Profile%20views&color=0e75b6&style=flat" alt="GitHub profile views of mahekmullani786" style="float: left; margin-right: 100px;" />
+</p>
 <!--
 **mahekmullani786/mahekmullani786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
